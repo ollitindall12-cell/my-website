@@ -15,14 +15,14 @@ window.OLLIOATS = {
 
   // Contact (orders are sent here by email)
   email: "ollioats@gmail.com",
-  instagram: "",   // CHECK: paste your Instagram link here to show it in the footer
+  instagram: "https://www.instagram.com/ollioats/",
 
   // Delivery wording
   area: "Retford",
   cutoffLine: "Order by Thursday 8pm for weekend delivery",                                                     // CHECK
   deliveryInfo: "Orders placed by Thursday 8pm are delivered at the weekend, ready for the week ahead.",       // CHECK
   deliveryArea: "We deliver across Retford. Just outside town? Email us your postcode and we'll let you know if we can reach you.",
-  shelfLife: "4 days",                                                                                         // CHECK
+  shelfLife: "5 days",
 
   // Flavours. Colours draw the pot illustrations:
   //   layer = the fruit/flavour layer, top = topping colour, bits = topping pieces
