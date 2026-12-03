@@ -14,13 +14,14 @@ window.OLLIOATS = {
   minPots: 3,       // CHECK: smallest box you'll deliver
 
   // Contact (orders are sent here by email)
-  email: "hello@ollioats.com",                       // CHECK
-  instagram: "https://www.instagram.com/ollioats/",  // CHECK
+  email: "ollioats@gmail.com",
+  instagram: "",   // CHECK: paste your Instagram link here to show it in the footer
 
   // Delivery wording
+  area: "Retford",
   cutoffLine: "Order by Thursday 8pm for weekend delivery",                                                     // CHECK
   deliveryInfo: "Orders placed by Thursday 8pm are delivered at the weekend, ready for the week ahead.",       // CHECK
-  deliveryArea: "We deliver locally. Send us your postcode and we'll let you know if you're in our area.",     // CHECK
+  deliveryArea: "We deliver across Retford. Just outside town? Email us your postcode and we'll let you know if we can reach you.",
   shelfLife: "4 days",                                                                                         // CHECK
 
   // Flavours. Colours draw the pot illustrations:

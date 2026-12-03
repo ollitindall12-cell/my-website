@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ollioats — overnight oats, ready when you are</title>
-  <meta name="description" content="Fresh overnight oats, made by hand in small batches and delivered to your door. Pick your flavours, build your box, and wake up to breakfast that's already sorted.">
+  <meta name="description" content="Fresh overnight oats, made by hand in small batches and delivered to your door in Retford. Biscoff, Oreo and Raspberry. Build your box and wake up to breakfast that's already sorted.">
   <meta name="theme-color" content="#FBF3E4">
   <meta property="og:title" content="Ollioats — overnight oats, ready when you are">
-  <meta property="og:description" content="Fresh overnight oats, made in small batches and delivered to your door.">
+  <meta property="og:description" content="Fresh overnight oats, made in small batches and delivered to your door in Retford.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,6 +22,7 @@
   <div class="ticker" aria-label="Ordering information">
     <div class="ticker__track">
       <span data-cfg="cutoffLine">Order by Thursday 8pm for weekend delivery</span><span aria-hidden="true">✦</span>
+      <span>Delivering across <span data-cfg="area">Retford</span></span><span aria-hidden="true">✦</span>
       <span>Made fresh in small batches</span><span aria-hidden="true">✦</span>
       <span data-cfg="saveLine">Weekly boxes available</span><span aria-hidden="true">✦</span>
       <span>Ready to eat straight from the fridge</span><span aria-hidden="true">✦</span>
@@ -93,7 +94,7 @@
         </li>
         <li>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
-          <div><strong>Brought to your door</strong><span>Local delivery, every week.</span></div>
+          <div><strong>Brought to your door</strong><span>Delivered across <span data-cfg="area">Retford</span>.</span></div>
         </li>
       </ul>
     </section>
@@ -141,7 +142,7 @@
           </div>
           <p class="summary__note" id="sumNote">Add at least <span data-cfg="minPots">3</span> pots to place an order.</p>
           <a class="btn btn--primary btn--block" id="orderBtn" href="#build" aria-disabled="true">Send my order</a>
-          <p class="summary__small">Sends your order to us by email. We'll reply to confirm your delivery slot and payment.</p>
+          <p class="summary__small">Opens an email to <strong data-cfg="email">ollioats@gmail.com</strong> with your order filled in. We'll reply to confirm your delivery slot and payment.</p>
         </div>
       </div>
     </section>
@@ -166,7 +167,7 @@
         <li class="step">
           <span class="step__num">03</span>
           <h3>You eat</h3>
-          <p>Delivered to your door, chilled. Keep in the fridge and grab one each morning.</p>
+          <p>Delivered to your door in <span data-cfg="area">Retford</span>, chilled. Keep in the fridge and grab one each morning.</p>
         </li>
       </ol>
     </section>
@@ -224,14 +225,14 @@
   <footer class="footer">
     <div class="footer__brand">
       <p class="footer__word" aria-hidden="true">ollioats</p>
-      <p>Overnight oats, made by hand.</p>
+      <p>Overnight oats, made by hand in <span data-cfg="area">Retford</span>.</p>
     </div>
     <ul class="footer__links">
       <li><a href="#flavours">Flavours</a></li>
       <li><a href="#build">Build your box</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a data-cfg-href="instagram" href="#" rel="noopener">Instagram</a></li>
-      <li><a data-cfg-href="email" href="#">Email us</a></li>
+      <li><a data-cfg-href="email" href="mailto:ollioats@gmail.com">ollioats@gmail.com</a></li>
     </ul>
     <p class="footer__legal">© <span id="year">2026</span> Ollioats</p>
   </footer>

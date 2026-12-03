@@ -62,7 +62,12 @@
     $("#saveBadge").hidden = save <= 0;
     $$('[data-price="weekly"]').forEach((el) => (el.textContent = money(CFG.prices.weekly)));
     if (save <= 0) $(".hero__price").innerHTML = `Just <strong>${money(CFG.prices.oneOff)}</strong> a pot`;
-    $$('[data-cfg-href="instagram"]').forEach((a) => (a.href = CFG.instagram));
+    $$('[data-cfg-href="instagram"]').forEach((a) => {
+      if (CFG.instagram) a.href = CFG.instagram;
+      else a.closest("li").remove();
+    });
+    set("area", CFG.area);
+    $$('[data-cfg="email"]').forEach((el) => (el.textContent = CFG.email));
     $$('[data-cfg-href="email"]').forEach((a) => (a.href = "mailto:" + CFG.email));
     $("#year").textContent = new Date().getFullYear();
     // Duplicate ticker content so the loop is seamless
