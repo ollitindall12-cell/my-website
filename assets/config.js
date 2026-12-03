@@ -24,33 +24,42 @@ window.OLLIOATS = {
   deliveryArea: "We deliver across Retford. Just outside town? Email us your postcode and we'll let you know if we can reach you.",
   shelfLife: "5 days",
 
-  // Flavours. Colours draw the pot illustrations:
-  //   layer = the fruit/flavour layer, top = topping colour, bits = topping pieces
-  // allergens: keep these matched to your recipes.
+  // Flavours.
+  //   photo:   optional, e.g. "assets/photos/biscoff.png" (a cut-out PNG/WebP).
+  //            When set, the photo replaces the drawn pot everywhere.
+  //   topping: which drawing to use: "biscuit", "cookie" or "raspberry"
+  //   colors:  bg = the flavour's background colour, the rest draw the pot
+  //   allergens: keep these matched to your recipes.
   flavours: [
     {
       id: "biscoff",
       name: "Biscoff",
-      tagline: "Biscoff spread swirl & crunchy biscuit crumb",
+      tagline: "Creamy oats with a Biscoff spread swirl and a crunchy biscuit crumb.",
       notes: ["Caramelised", "Bestseller"],
       allergens: "Milk, oats (gluten), wheat, soy",
-      colors: { layer: "#C47A2C", top: "#8B4F1D", bits: "#E8B77A", bg: "#F3D2A6" },
+      photo: "",
+      topping: "biscuit",
+      colors: { bg: "#A9561C", soft: "#F3D9BC", sauce: "#B8681F", sauceLight: "#D98E3F", sauceDark: "#8A4612" },
     },
     {
       id: "oreo",
       name: "Oreo",
-      tagline: "Cookies & cream oats with crushed Oreo pieces",
+      tagline: "Cookies and cream oats loaded with crushed Oreo pieces.",
       notes: ["Cookies & cream", "Indulgent"],
       allergens: "Milk, oats (gluten), wheat, soy",
-      colors: { layer: "#3A3230", top: "#1E1A19", bits: "#F6F1E7", bg: "#DCD8D3" },
+      photo: "",
+      topping: "cookie",
+      colors: { bg: "#2C2422", soft: "#E4DFDA", sauce: "#EFE8DD", sauceLight: "#FFFFFF", sauceDark: "#CFC4B6" },
     },
     {
       id: "raspberry",
       name: "Raspberry",
-      tagline: "Raspberry compote & creamy vanilla oats",
+      tagline: "Creamy vanilla oats topped with raspberry compote and fresh raspberries.",
       notes: ["Fruity", "Fresh"],
       allergens: "Milk, oats (gluten)",
-      colors: { layer: "#D7264F", top: "#A3123A", bits: "#F57A96", bg: "#F9C4CF" },
+      photo: "",
+      topping: "raspberry",
+      colors: { bg: "#A8173D", soft: "#F6D2DA", sauce: "#C81E45", sauceLight: "#E8456A", sauceDark: "#8C0F2E" },
     },
   ],
 };
