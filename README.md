@@ -4,7 +4,7 @@ A one-page website for Ollioats overnight oats. It's plain HTML, CSS and JavaScr
 
 ## Changing prices, flavours and details
 
-Everything about the business is in **`assets/config.js`**: prices, the smallest box size, the order email, Instagram link, delivery wording and the flavours (names, descriptions, allergens and pot colours). Edit that file and the whole site updates. Lines marked `CHECK` are placeholders to replace with your real details.
+Everything about the business is in **`assets/config.js`**: prices, the smallest box size, the order email, Instagram link, delivery wording and the flavours (names, descriptions, allergens and pot colours). Edit that file and the whole site updates.
 
 ## How ordering works
 
