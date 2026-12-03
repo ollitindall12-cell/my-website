@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ollioats — overnight oats, made in Retford</title>
-  <meta name="description" content="Fresh overnight oats, made by hand in small batches and delivered to your door in Retford. Biscoff, Oreo and Raspberry. Build your box and wake up to breakfast that's already sorted.">
+  <meta name="description" content="High-protein overnight oats: 30g+ protein and around 500 calories in every pot. Made by hand and delivered to your door in Retford. Biscoff, Oreo and Raspberry.">
   <meta name="theme-color" content="#A9561C">
   <meta property="og:title" content="Ollioats — overnight oats, made in Retford">
-  <meta property="og:description" content="Fresh overnight oats, made in small batches and delivered to your door in Retford.">
+  <meta property="og:description" content="30g+ protein, 500 calories, zero effort. Overnight oats delivered in Retford.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,6 +20,7 @@
 
   <div class="ticker" aria-label="Ordering information">
     <div class="ticker__track">
+      <span>30g+ protein in every pot</span><i aria-hidden="true"></i>
       <span data-cfg="cutoffLine">Order by Thursday 8pm for weekend delivery</span><i aria-hidden="true"></i>
       <span>Delivering across <span data-cfg="area">Retford</span></span><i aria-hidden="true"></i>
       <span>Made fresh by hand every week</span><i aria-hidden="true"></i>
@@ -50,6 +51,11 @@
           <p class="hero__eyebrow">Overnight oats · Made in <span data-cfg="area">Retford</span></p>
           <h1 class="hero__name" id="heroName" aria-live="polite">Biscoff</h1>
           <p class="hero__tagline" id="heroTagline">Creamy oats with a Biscoff spread swirl and a crunchy biscuit crumb.</p>
+          <dl class="macros" aria-label="Per pot">
+            <div><dt>Protein</dt><dd id="heroProtein">30g+</dd></div>
+            <div><dt>Calories</dt><dd id="heroKcal">500</dd></div>
+            <div><dt>Fridge life</dt><dd><span data-cfg="shelfLife">5 days</span></dd></div>
+          </dl>
           <div class="hero__buy">
             <p class="hero__price"><strong data-price>£5.99</strong><span>per pot</span></p>
             <a class="btn btn--cream" href="#build" id="heroOrder">Order now
@@ -65,8 +71,8 @@
             <span class="bit bit--1"></span><span class="bit bit--2"></span><span class="bit bit--3"></span><span class="bit bit--4"></span>
           </div>
           <div class="hero__seal" aria-hidden="true">
-            <svg viewBox="0 0 120 120"><defs><path id="seal" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs><text><textPath href="#seal" textLength="268" lengthAdjust="spacingAndGlyphs">MADE FRESH · SMALL BATCH · RETFORD · </textPath></text></svg>
-            <span>5<small>day<br>fresh</small></span>
+            <svg viewBox="0 0 120 120"><defs><path id="seal" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs><text><textPath href="#seal" textLength="268" lengthAdjust="spacingAndGlyphs">HIGH PROTEIN · OVERNIGHT OATS · </textPath></text></svg>
+            <span class="seal__num" id="sealProtein">30g+</span><small class="seal__lbl">protein</small>
           </div>
         </div>
       </div>
@@ -80,12 +86,17 @@
 
     <!-- RANGE -->
     <section class="range" id="flavours" aria-labelledby="range-title">
+      <ul class="stats" aria-label="In every pot">
+        <li><strong data-cfg="protein">30g+</strong><span>protein</span></li>
+        <li><strong data-cfg="kcal">500</strong><span>calories</span></li>
+        <li><strong>0</strong><span>minutes of effort</span></li>
+      </ul>
       <div class="range__intro">
         <div>
           <p class="eyebrow">The range</p>
-          <h2 id="range-title" class="title"><span data-cfg="flavourCount">Three</span> flavours.<br><em>All worth getting up for.</em></h2>
+          <h2 id="range-title" class="title"><span data-cfg="flavourCount">Three</span> flavours.<br><em>30g+ protein in each.</em></h2>
         </div>
-        <p class="range__lede">Thick, creamy oats soaked overnight, then finished with proper toppings. Made by hand in small batches every week, so every pot is fresh.</p>
+        <p class="range__lede">Every pot packs over 30g of protein for around 500 calories: a proper breakfast that keeps you full until lunch. Thick, creamy oats soaked overnight, finished with proper toppings and made by hand every week.</p>
       </div>
 
       <ul class="tiles" id="tiles">
@@ -100,7 +111,7 @@
         <div class="build__intro">
           <p class="eyebrow eyebrow--light">Build your box</p>
           <h2 id="build-title" class="title">Fill your fridge<br><em>for the week.</em></h2>
-          <p>Choose your flavours and how many of each. Get a fresh box every week, or try a one-off box first. You can change, skip or pause a weekly box any time before the cut-off.</p>
+          <p>Five pots is a week of 30g+ protein breakfasts. Choose your flavours and how many of each. Get a fresh box every week, or try a one-off box first. You can change, skip or pause a weekly box any time before the cut-off.</p>
           <div class="build__stack" aria-hidden="true">
             <div class="build__pot build__pot--a" id="stackA"></div>
             <div class="build__pot build__pot--b" id="stackB"></div>

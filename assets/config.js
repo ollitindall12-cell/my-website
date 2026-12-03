@@ -29,6 +29,7 @@ window.OLLIOATS = {
   //            When set, the photo replaces the drawn pot everywhere.
   //   topping: which drawing to use: "biscuit", "cookie" or "raspberry"
   //   colors:  bg = the flavour's background colour, the rest draw the pot
+  //   protein, kcal: per pot, shown across the site. Keep them matched to your labels.
   //   allergens: keep these matched to your recipes.
   flavours: [
     {
@@ -37,6 +38,8 @@ window.OLLIOATS = {
       tagline: "Creamy oats with a Biscoff spread swirl and a crunchy biscuit crumb.",
       notes: ["Caramelised", "Bestseller"],
       allergens: "Milk, oats (gluten), wheat, soy",
+      protein: "30g+",   // per pot
+      kcal: "500",       // per pot
       photo: "",
       topping: "biscuit",
       colors: { bg: "#A9561C", soft: "#F3D9BC", sauce: "#B8681F", sauceLight: "#D98E3F", sauceDark: "#8A4612" },
@@ -47,6 +50,8 @@ window.OLLIOATS = {
       tagline: "Cookies and cream oats loaded with crushed Oreo pieces.",
       notes: ["Cookies & cream", "Indulgent"],
       allergens: "Milk, oats (gluten), wheat, soy",
+      protein: "30g+",   // per pot
+      kcal: "500",       // per pot
       photo: "",
       topping: "cookie",
       colors: { bg: "#2C2422", soft: "#E4DFDA", sauce: "#EFE8DD", sauceLight: "#FFFFFF", sauceDark: "#CFC4B6" },
@@ -57,6 +62,8 @@ window.OLLIOATS = {
       tagline: "Creamy vanilla oats topped with raspberry compote and fresh raspberries.",
       notes: ["Fruity", "Fresh"],
       allergens: "Milk, oats (gluten)",
+      protein: "30g+",   // per pot
+      kcal: "500",       // per pot
       photo: "",
       topping: "raspberry",
       colors: { bg: "#A8173D", soft: "#F6D2DA", sauce: "#C81E45", sauceLight: "#E8456A", sauceDark: "#8C0F2E" },

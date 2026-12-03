@@ -22,6 +22,8 @@
     set("shelfLife", CFG.shelfLife);
     set("area", CFG.area);
     set("email", CFG.email);
+    set("protein", FL[0].protein);
+    set("kcal", FL[0].kcal);
     set("flavourCount", words[FL.length] || String(FL.length));
     $$("[data-price]").forEach((el) => (el.textContent = money(Math.min(CFG.prices.oneOff, CFG.prices.weekly))));
     $$('[data-cfg-href="email"]').forEach((a) => (a.href = "mailto:" + CFG.email));
@@ -81,6 +83,9 @@
     $$(".bit").forEach((b, k) => b.style.setProperty("--bit", k % 2 ? f.colors.sauceLight : f.colors.sauce));
     $$(".hero__switch button").forEach((b, k) => b.setAttribute("aria-pressed", String(k === i)));
     $("#heroPot").setAttribute("aria-label", `A pot of ${f.name} overnight oats`);
+    $("#heroProtein").textContent = f.protein;
+    $("#heroKcal").textContent = f.kcal;
+    $("#sealProtein").textContent = f.protein;
 
     const name = $("#heroName"), tag = $("#heroTagline"), potEl = $("#heroPot");
     if (animate && hasMotion()) {
@@ -112,6 +117,7 @@
         <div class="tile__pot">${pot(f, { shadow: false })}</div>
         <h3>${esc(f.name)}</h3>
         <p class="tile__tagline">${esc(f.tagline)}</p>
+        <ul class="tile__macros" aria-label="Per pot"><li><strong>${esc(f.protein)}</strong><span>protein</span></li><li><strong>${esc(f.kcal)}</strong><span>calories</span></li></ul>
         <ul class="tile__tags">${f.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>
         <p class="tile__allergens"><strong>Allergens:</strong> ${esc(f.allergens)}</p>
         <div class="tile__foot">
@@ -130,7 +136,7 @@
     rows.innerHTML = FL.map((f) => `
       <li data-id="${esc(f.id)}" style="--soft:${f.colors.soft}">
         <span class="rows__thumb" aria-hidden="true">${pot(f, { label: false, shadow: false })}</span>
-        <span><span class="rows__name">${esc(f.name)}</span><br><span class="rows__price">${money(CFG.prices.oneOff)} a pot</span></span>
+        <span><span class="rows__name">${esc(f.name)}</span><br><span class="rows__price">${money(CFG.prices.oneOff)} a pot</span><span class="rows__macro"> · ${esc(f.protein)} protein</span></span>
         <span class="stepper" role="group" aria-label="${esc(f.name)} quantity">
           <button type="button" data-step="-1" aria-label="Remove one ${esc(f.name)}">−</button>
           <output aria-live="polite">0</output>
