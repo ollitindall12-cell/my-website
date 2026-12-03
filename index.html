@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ollioats — overnight oats, ready when you are</title>
+  <meta name="description" content="Fresh overnight oats, made by hand in small batches and delivered to your door. Pick your flavours, build your box, and wake up to breakfast that's already sorted.">
+  <meta name="theme-color" content="#FBF3E4">
+  <meta property="og:title" content="Ollioats — overnight oats, ready when you are">
+  <meta property="og:description" content="Fresh overnight oats, made in small batches and delivered to your door.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div class="ticker" aria-label="Ordering information">
+    <div class="ticker__track">
+      <span data-cfg="cutoffLine">Order by Thursday 8pm for weekend delivery</span><span aria-hidden="true">✦</span>
+      <span>Made fresh in small batches</span><span aria-hidden="true">✦</span>
+      <span data-cfg="saveLine">Save with a weekly box</span><span aria-hidden="true">✦</span>
+      <span>Ready to eat straight from the fridge</span><span aria-hidden="true">✦</span>
+    </div>
+  </div>
+
+  <header class="nav" id="top">
+    <a class="logo" href="#top" aria-label="Ollioats home">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="20" rx="12" ry="17" transform="rotate(25 20 20)" fill="currentColor"/><path d="M14 29 C 19 21, 22 15, 27 10" stroke="var(--cream)" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+      <span>ollioats</span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#flavours">Flavours</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--small btn--ink" href="#build">Build your box</a>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Overnight oats, made by hand</p>
+        <h1 id="hero-title" class="hero__title">
+          <span class="line"><span>Breakfast,</span></span>
+          <span class="line"><span>sorted the</span></span>
+          <span class="line"><span><em>night before.</em></span></span>
+        </h1>
+        <p class="hero__lede">Creamy, filling pots of oats, soaked overnight and topped with the good stuff. Grab one from the fridge and you're out the door.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="#build">Build your box</a>
+          <a class="btn btn--ghost" href="#flavours">See the flavours</a>
+        </div>
+        <p class="hero__price" aria-live="polite">
+          From <strong data-price="weekly">£3.90</strong> a pot on a weekly box
+        </p>
+      </div>
+
+      <div class="hero__stage">
+        <div class="hero__blob" aria-hidden="true"></div>
+        <div class="hero__jar" id="heroJar" role="img" aria-label="A pot of Golden Hour overnight oats"></div>
+        <div class="hero__sticker" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ" textLength="272" lengthAdjust="spacingAndGlyphs">MADE FRESH ✦ SMALL BATCH ✦ NO FAFF ✦ </textPath></text></svg>
+        </div>
+        <div class="hero__picker" role="group" aria-label="Preview a flavour">
+          <!-- filled by JS -->
+        </div>
+        <p class="hero__flavour-name" id="heroName" aria-live="polite">Golden Hour</p>
+      </div>
+    </section>
+
+    <!-- VALUE STRIP -->
+    <section class="perks" aria-label="Why Ollioats">
+      <ul>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg>
+          <div><strong>Zero morning effort</strong><span>Lid off, spoon in.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20h10M12 20V9"/><path d="M12 9c0-3 2-5 5-5 0 3-2 5-5 5Zm0 0C12 6 10 4 7 4c0 3 2 5 5 5Z"/></svg>
+          <div><strong>Real ingredients</strong><span>Oats, fruit, proper flavour.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M5 9h14M9 6h.01"/></svg>
+          <div><strong>Fridge-fresh</strong><span>Made in small batches each week.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
+          <div><strong>Brought to your door</strong><span>Local delivery, every week.</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- FLAVOURS -->
+    <section class="flavours" id="flavours" aria-labelledby="flavours-title">
+      <div class="section-head">
+        <p class="eyebrow">The line-up</p>
+        <h2 id="flavours-title" class="display"><span data-cfg="flavourCount">Five</span> flavours.<br>No two mornings the same.</h2>
+      </div>
+      <ul class="flavour-grid" id="flavourGrid">
+        <!-- filled by JS -->
+      </ul>
+    </section>
+
+    <!-- BUILD YOUR BOX -->
+    <section class="build" id="build" aria-labelledby="build-title">
+      <div class="build__intro">
+        <p class="eyebrow eyebrow--light">Build your box</p>
+        <h2 id="build-title" class="display">Your week,<br>your way.</h2>
+        <p>Pick your flavours and how many of each. Go weekly to save, or try a one-off box first. You can change or pause a weekly box any time before the order cut-off.</p>
+
+        <fieldset class="toggle" aria-label="How often">
+          <legend class="sr-only">How often</legend>
+          <input type="radio" id="planWeekly" name="plan" value="weekly" checked>
+          <label for="planWeekly">Weekly <span class="toggle__save" id="saveBadge">Save 13%</span></label>
+          <input type="radio" id="planOnce" name="plan" value="once">
+          <label for="planOnce">One-off</label>
+        </fieldset>
+      </div>
+
+      <div class="build__panel">
+        <ul class="picker" id="picker">
+          <!-- filled by JS -->
+        </ul>
+
+        <div class="summary" aria-live="polite">
+          <div class="summary__row">
+            <span class="summary__label">Your box</span>
+            <span class="summary__count" id="sumCount">0 pots</span>
+          </div>
+          <div class="summary__row summary__row--total">
+            <span>Total</span>
+            <span><s id="sumWas" hidden></s> <strong id="sumTotal">£0.00</strong></span>
+          </div>
+          <p class="summary__note" id="sumNote">Add at least <span data-cfg="minPots">3</span> pots to place an order.</p>
+          <a class="btn btn--primary btn--block" id="orderBtn" href="#build" aria-disabled="true">Send my order</a>
+          <p class="summary__small">Sends your order to us by email. We'll reply to confirm your delivery slot and payment.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title" class="display">Three steps.<br>One easy breakfast.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num">01</span>
+          <h3>Pick</h3>
+          <p>Choose your flavours and quantities, weekly or as a one-off.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">02</span>
+          <h3>We soak</h3>
+          <p>We make every pot by hand and let it soak overnight so it's thick and creamy.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">03</span>
+          <h3>You eat</h3>
+          <p>Delivered to your door, chilled. Keep in the fridge and grab one each morning.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- STORY -->
+    <section class="story" aria-labelledby="story-title">
+      <div class="story__inner">
+        <p class="eyebrow">Small batch, big flavour</p>
+        <h2 id="story-title" class="display story__quote">We're not a factory. We're a kitchen, a lot of oats and a <em>slightly</em> unhealthy obsession with toppings.</h2>
+        <p class="story__body">Every Ollioats pot is made by hand in small batches, so what lands on your doorstep was made that week, not months ago. Good oats, real fruit, proper flavour, and a breakfast you'll actually look forward to.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <p class="eyebrow">Good questions</p>
+        <h2 id="faq-title" class="display">FAQ</h2>
+      </div>
+      <div class="faq__list">
+        <details>
+          <summary>How long do the pots keep?</summary>
+          <p>Keep them in the fridge and eat them within <span data-cfg="shelfLife">4 days</span> of delivery. Each lid has a best-before date.</p>
+        </details>
+        <details>
+          <summary>Where do you deliver?</summary>
+          <p data-cfg="deliveryArea">We deliver locally. Send us your postcode and we'll let you know if you're in our area.</p>
+        </details>
+        <details>
+          <summary>When does my order arrive?</summary>
+          <p data-cfg="deliveryInfo">Orders placed by Thursday 8pm are delivered at the weekend, ready for the week ahead.</p>
+        </details>
+        <details>
+          <summary>Can I pause or change a weekly box?</summary>
+          <p>Yes. Just let us know before the order cut-off and we'll change your flavours, skip a week or pause your box. No fees, no fuss.</p>
+        </details>
+        <details>
+          <summary>What about allergens?</summary>
+          <p>Our pots are made in a kitchen that handles nuts, milk, gluten (oats) and soy. Full ingredients and allergens are listed on every flavour and every lid. If you have a question, ask us before ordering.</p>
+        </details>
+        <details>
+          <summary>Should I eat them cold?</summary>
+          <p>That's how they're made to be eaten: straight from the fridge. If you prefer them warm, pop one in a bowl and microwave for about a minute, stirring halfway.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title" class="cta__title">Tomorrow's breakfast<br>is <em>one tap</em> away.</h2>
+      <a class="btn btn--primary btn--large" href="#build">Build your box</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <p class="footer__word" aria-hidden="true">ollioats</p>
+      <p>Overnight oats, made by hand.</p>
+    </div>
+    <ul class="footer__links">
+      <li><a href="#flavours">Flavours</a></li>
+      <li><a href="#build">Build your box</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a data-cfg-href="instagram" href="#" rel="noopener">Instagram</a></li>
+      <li><a data-cfg-href="email" href="#">Email us</a></li>
+    </ul>
+    <p class="footer__legal">© <span id="year">2026</span> Ollioats</p>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="assets/config.js" defer></script>
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
