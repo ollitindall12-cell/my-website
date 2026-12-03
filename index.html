@@ -23,7 +23,7 @@
     <div class="ticker__track">
       <span data-cfg="cutoffLine">Order by Thursday 8pm for weekend delivery</span><span aria-hidden="true">✦</span>
       <span>Made fresh in small batches</span><span aria-hidden="true">✦</span>
-      <span data-cfg="saveLine">Save with a weekly box</span><span aria-hidden="true">✦</span>
+      <span data-cfg="saveLine">Weekly boxes available</span><span aria-hidden="true">✦</span>
       <span>Ready to eat straight from the fridge</span><span aria-hidden="true">✦</span>
     </div>
   </div>
@@ -59,20 +59,20 @@
           <a class="btn btn--ghost" href="#flavours">See the flavours</a>
         </div>
         <p class="hero__price" aria-live="polite">
-          From <strong data-price="weekly">£3.90</strong> a pot on a weekly box
+          Just <strong data-price="weekly">£5.99</strong> a pot
         </p>
       </div>
 
       <div class="hero__stage">
         <div class="hero__blob" aria-hidden="true"></div>
-        <div class="hero__jar" id="heroJar" role="img" aria-label="A pot of Golden Hour overnight oats"></div>
+        <div class="hero__jar" id="heroJar" role="img" aria-label="A pot of Biscoff overnight oats"></div>
         <div class="hero__sticker" aria-hidden="true">
           <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ" textLength="272" lengthAdjust="spacingAndGlyphs">MADE FRESH ✦ SMALL BATCH ✦ NO FAFF ✦ </textPath></text></svg>
         </div>
         <div class="hero__picker" role="group" aria-label="Preview a flavour">
           <!-- filled by JS -->
         </div>
-        <p class="hero__flavour-name" id="heroName" aria-live="polite">Golden Hour</p>
+        <p class="hero__flavour-name" id="heroName" aria-live="polite">Biscoff</p>
       </div>
     </section>
 
@@ -102,7 +102,7 @@
     <section class="flavours" id="flavours" aria-labelledby="flavours-title">
       <div class="section-head">
         <p class="eyebrow">The line-up</p>
-        <h2 id="flavours-title" class="display"><span data-cfg="flavourCount">Five</span> flavours.<br>No two mornings the same.</h2>
+        <h2 id="flavours-title" class="display"><span data-cfg="flavourCount">Three</span> flavours.<br>No two mornings the same.</h2>
       </div>
       <ul class="flavour-grid" id="flavourGrid">
         <!-- filled by JS -->
@@ -114,12 +114,12 @@
       <div class="build__intro">
         <p class="eyebrow eyebrow--light">Build your box</p>
         <h2 id="build-title" class="display">Your week,<br>your way.</h2>
-        <p>Pick your flavours and how many of each. Go weekly to save, or try a one-off box first. You can change or pause a weekly box any time before the order cut-off.</p>
+        <p>Pick your flavours and how many of each. Get a fresh box every week, or try a one-off box first. You can change or pause a weekly box any time before the order cut-off.</p>
 
         <fieldset class="toggle" aria-label="How often">
           <legend class="sr-only">How often</legend>
           <input type="radio" id="planWeekly" name="plan" value="weekly" checked>
-          <label for="planWeekly">Weekly <span class="toggle__save" id="saveBadge">Save 13%</span></label>
+          <label for="planWeekly">Weekly <span class="toggle__save" id="saveBadge" hidden>Save</span></label>
           <input type="radio" id="planOnce" name="plan" value="once">
           <label for="planOnce">One-off</label>
         </fieldset>

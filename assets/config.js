@@ -8,8 +8,8 @@
 window.OLLIOATS = {
   // Prices in pounds
   prices: {
-    oneOff: 4.50,   // CHECK: price per pot for a one-off box
-    weekly: 3.90,   // CHECK: price per pot on a weekly box
+    oneOff: 5.99,   // price per pot for a one-off box
+    weekly: 5.99,   // price per pot on a weekly box (set lower to show a weekly saving)
   },
   minPots: 3,       // CHECK: smallest box you'll deliver
 
@@ -28,44 +28,28 @@ window.OLLIOATS = {
   // allergens: CHECK every list against your real recipes.
   flavours: [
     {
-      id: "golden-hour",
-      name: "Golden Hour",
-      tagline: "Mango, passion fruit & toasted coconut",
-      notes: ["Fruity", "Tropical"],
-      allergens: "Milk, oats (gluten)",
-      colors: { layer: "#F5A524", top: "#FFD66B", bits: "#FFF6DA", bg: "#FFE3A3" },
+      id: "biscoff",
+      name: "Biscoff",
+      tagline: "Biscoff spread swirl & crunchy biscuit crumb", // CHECK wording
+      notes: ["Caramelised", "Bestseller"],
+      allergens: "Milk, oats (gluten), wheat, soy",            // CHECK against your recipe
+      colors: { layer: "#C47A2C", top: "#8B4F1D", bits: "#E8B77A", bg: "#F3D2A6" },
     },
     {
-      id: "berry-good",
-      name: "Berry Good Morning",
-      tagline: "Mixed berry compote & vanilla yoghurt",
-      notes: ["Fruity", "Bestseller"],
-      allergens: "Milk, oats (gluten)",
-      colors: { layer: "#C2306A", top: "#7A2E8E", bits: "#E85D8F", bg: "#F7C6D9" },
+      id: "oreo",
+      name: "Oreo",
+      tagline: "Cookies & cream oats with crushed Oreo pieces", // CHECK wording
+      notes: ["Cookies & cream", "Indulgent"],
+      allergens: "Milk, oats (gluten), wheat, soy",            // CHECK against your recipe
+      colors: { layer: "#3A3230", top: "#1E1A19", bits: "#F6F1E7", bg: "#DCD8D3" },
     },
     {
-      id: "apple-crumble",
-      name: "Apple Crumble",
-      tagline: "Cinnamon apple & buttery oat crumble",
-      notes: ["Cosy", "Spiced"],
-      allergens: "Milk, oats (gluten), wheat",
-      colors: { layer: "#C98A3D", top: "#8A5A2B", bits: "#F2D49B", bg: "#F3D7AE" },
-    },
-    {
-      id: "choc-hazelnut",
-      name: "Choc Hazelnut",
-      tagline: "Rich cocoa oats & roasted hazelnuts",
-      notes: ["Indulgent", "Chocolatey"],
-      allergens: "Milk, oats (gluten), hazelnuts, soy",
-      colors: { layer: "#5A3324", top: "#3A1F15", bits: "#C98F5A", bg: "#D9BFA8" },
-    },
-    {
-      id: "pb-jam",
-      name: "PB & Jam",
-      tagline: "Peanut butter swirl & raspberry jam",
-      notes: ["Classic", "Nutty"],
-      allergens: "Milk, oats (gluten), peanuts",
-      colors: { layer: "#E2553F", top: "#B9733A", bits: "#F6C27A", bg: "#F9C9B8" },
+      id: "raspberry",
+      name: "Raspberry",
+      tagline: "Raspberry compote & creamy vanilla oats",       // CHECK wording
+      notes: ["Fruity", "Fresh"],
+      allergens: "Milk, oats (gluten)",                        // CHECK against your recipe
+      colors: { layer: "#D7264F", top: "#A3123A", bits: "#F57A96", bg: "#F9C4CF" },
     },
   ],
 };

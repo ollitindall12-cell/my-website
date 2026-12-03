@@ -265,7 +265,8 @@ em { font-style: italic; }
 }
 @media (min-width: 600px) { .flavour-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 900px) { .flavour-grid { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 1240px) { .flavour-grid { grid-template-columns: repeat(5, 1fr); gap: 16px; } .flavour { padding: 22px 18px 20px; } .flavour h3 { font-size: 24px; } }
+@media (min-width: 1240px) { .flavour-grid[data-count="5"] { grid-template-columns: repeat(5, 1fr); gap: 16px; } .flavour-grid[data-count="5"] .flavour { padding: 22px 18px 20px; } .flavour-grid[data-count="5"] .flavour h3 { font-size: 24px; } }
+.flavour-grid[data-count="3"] .flavour__jar { width: 52%; }
 .flavour {
   position: relative;
   display: flex; flex-direction: column;
