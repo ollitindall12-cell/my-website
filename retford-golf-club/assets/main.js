@@ -220,7 +220,7 @@
 
   // Hero intro
   gsap.timeline({ defaults: { ease: "power4.out" } })
-    .from(".hero__img", { scale: 1.12, duration: 2.6, ease: "power2.out" })
+    .from(".hero__img", { scale: 1.06, duration: 2.6, ease: "power2.out" })
     .from(".hero__eyebrow", { y: 20, opacity: 0, duration: 1 }, .3)
     .from(".hero__title .line > *", { yPercent: 110, duration: 1.4, stagger: .12 }, .4)
     .from(".hero__lede", { y: 24, opacity: 0, duration: 1.1 }, .9)
