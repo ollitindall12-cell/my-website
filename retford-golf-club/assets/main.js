@@ -192,11 +192,12 @@
   });
 
   /* ---------- Motion ---------- */
-  if (!window.gsap || reduced) {
+  const staticPage = () => {
     document.documentElement.classList.remove("js");
     addEventListener("scroll", () => onScroll(scrollY), { passive: true });
-    return;
-  }
+  };
+  try {
+    if (!window.gsap || !window.ScrollTrigger || reduced) { staticPage(); return; }
 
   gsap.registerPlugin(ScrollTrigger);
 
@@ -268,4 +269,11 @@
     clipPath: "inset(0 0 100% 0)", duration: 1.4, ease: "power3.inOut", stagger: .2,
     scrollTrigger: { trigger: ".timeline", start: "top 70%" }
   });
+    window.__siteReady = true;
+  } catch (err) {
+    // If anything in the animations fails, show the page without them
+    if (lenis) { try { lenis.destroy(); } catch (e) {} }
+    $$(".reveal").forEach(el => { el.style.opacity = ""; el.style.transform = ""; });
+    staticPage();
+  }
 })();
