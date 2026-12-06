@@ -21,11 +21,15 @@ Then open http://localhost:8000.
 
 All photos in `assets/photos/` come from the club's current website. Photos that had text printed on them have been cropped, and every photo is resized for the web. Hole diagrams are in `assets/photos/holes/1.jpg` to `18.jpg`. To swap a photo, replace the file and keep its name.
 
-## Before going live
+## Keeping it up to date
 
-- The open competition dates are for 2027. Update them each season.
-- Course figures (par 71, 6,196 yards from the Blue tees) come from the club's course page, dated March 2025.
-- Check the Head PGA Professional's name in the Golf Shop section.
+All details were checked against the club's website in December 2026. These parts go out of date and need updating each season:
+
+- Open competition dates, in `index.html`
+- Society prices (from £35 midweek, £40 weekends) and corporate packages (from £600 + VAT)
+- Staff names in the Golf Shop and Lessons sections
+
+Hole 10 is listed as 546 yards from the Blue tees, which matches the club's scorecard total of 6,196 yards. The club's hole description and diagram say 538 yards.
 
 ## What's inside
 

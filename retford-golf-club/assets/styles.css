@@ -656,3 +656,7 @@ html { font-variant-numeric: lining-nums; }
   .contact__line { flex-direction: column; gap: 2px; }
   .contact__line a { font-size: 20px; }
 }
+.society__call { margin: 16px 0 0; font-size: 13.5px; }
+.society__call a { color: var(--gold-light); }
+.enquiry__intro { margin: -14px 0 26px; font-size: 14.5px; }
+.contact__info > p.reveal { max-width: 440px; }
