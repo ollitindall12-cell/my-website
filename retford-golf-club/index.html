@@ -6,10 +6,17 @@
   <title>Retford Golf Club · Est. 1920 · Parkland golf in Nottinghamshire</title>
   <meta name="description" content="Retford Golf Club in Ordsall, Nottinghamshire: an 18-hole, par 71 parkland course and a friendly members' club since 1920. Book a tee time, join, or bring your society.">
   <meta name="theme-color" content="#0b0c0b">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-64.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Retford Golf Club">
+  <meta property="og:title" content="Retford Golf Club · Parkland golf in Nottinghamshire since 1920">
+  <meta property="og:description" content="An 18-hole, par 71 parkland course in Ordsall, Retford. Book a tee time, join the club, or bring your society.">
+  <meta property="og:image" content="assets/photos/hero-1600.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/photos/hero.jpg" as="image">
+  <link rel="preload" as="image" href="assets/photos/hero-2800.jpg" imagesrcset="assets/photos/hero-1600.jpg 1600w, assets/photos/hero-2800.jpg 2800w" imagesizes="(orientation: portrait) 175vh, 100vw" fetchpriority="high">
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__siteReady)document.documentElement.classList.remove("js")},2500)</script>
   <link rel="stylesheet" href="assets/vendor/lenis.css">
   <link rel="stylesheet" href="assets/styles.css">
@@ -22,7 +29,7 @@
 <header class="nav" id="nav">
   <div class="nav__inner">
     <a class="brand" href="#top" aria-label="Retford Golf Club, home">
-      <svg class="crest" viewBox="0 0 64 72" aria-hidden="true"><use href="#crest"/></svg>
+      <img class="crest" src="assets/brand/crest-gold-256.png" alt="" width="46" height="46">
       <span class="brand__text">
         <span class="brand__name">Retford</span>
         <span class="brand__sub">Golf Club · 1920</span>
@@ -70,13 +77,15 @@
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
   <div class="hero__media" aria-hidden="true">
-    <img class="hero__img" src="assets/photos/hero.jpg" alt="" fetchpriority="high">
+    <div class="hero__drift">
+      <img class="hero__img" src="assets/photos/hero-2800.jpg" srcset="assets/photos/hero-1600.jpg 1600w, assets/photos/hero-2800.jpg 2800w" sizes="(orientation: portrait) 175vh, 100vw" width="2800" height="1750" alt="" fetchpriority="high" decoding="async">
+    </div>
     <div class="hero__shade"></div>
-    <div class="grain"></div>
+    <div class="hero__vignette"></div>
   </div>
 
   <div class="hero__content wrap">
-    <p class="eyebrow hero__eyebrow"><span class="rule"></span>Ordsall · Retford · Nottinghamshire</p>
+    <p class="eyebrow hero__eyebrow"><span class="rule"></span><span class="hero__eyebrow-extra">Ordsall · </span>Retford · Nottinghamshire</p>
     <h1 class="hero__title">
       <span class="line"><span>A century of</span></span>
       <span class="line"><span><em>parkland</em> golf</span></span>
@@ -93,6 +102,11 @@
     <span class="hero__card-text">Booking online gets you the best price, especially for three- and four-balls.</span>
     <span class="hero__card-arrow" aria-hidden="true">→</span>
   </a>
+
+  <div class="hero__rail wrap" aria-hidden="true">
+    <img class="hero__seal" src="assets/brand/crest-gold-256.png" alt="" width="44" height="44">
+    <span>Est. 1920</span><i></i><span>Brecks Road, Ordsall</span>
+  </div>
 
   <a class="hero__scroll" href="#intro" aria-label="Scroll to continue"><span></span></a>
 </section>
@@ -526,8 +540,7 @@
 <footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand">
-      <svg class="crest crest--lg" viewBox="0 0 64 72" aria-hidden="true"><use href="#crest"/></svg>
-      <p class="footer__motto">Est. 1920</p>
+      <img class="crest crest--lg" src="assets/brand/crest-gold-640.png" alt="Retford Golf Club crest" width="112" height="112" loading="lazy">
     </div>
     <nav class="footer__nav" aria-label="Footer">
       <a href="#course">The Course</a>
@@ -550,18 +563,6 @@
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
-
-<!-- Crest symbol, used in nav and footer -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="crest" viewBox="0 0 64 72">
-    <path d="M32 2 L60 10 V36 C60 54 46 65 32 70 C18 65 4 54 4 36 V10 Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
-    <path d="M32 7 L55 13.5 V36 C55 51 44 60.5 32 65 C20 60.5 9 51 9 36 V13.5 Z" fill="none" stroke="currentColor" stroke-width=".7" opacity=".6"/>
-    <text x="32" y="40" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="20" font-style="italic" font-weight="500" fill="currentColor">RGC</text>
-    <line x1="18" y1="47" x2="46" y2="47" stroke="currentColor" stroke-width=".7"/>
-    <text x="32" y="55" text-anchor="middle" font-family="Manrope, sans-serif" font-size="5" letter-spacing="1.2" fill="currentColor">1920</text>
-    <path d="M32 16 v10 M32 16 l6 2.2 -6 2.2" fill="none" stroke="currentColor" stroke-width="1"/>
-  </symbol>
-</svg>
 
 <script src="assets/config.js"></script>
 <script src="assets/holes.js"></script>

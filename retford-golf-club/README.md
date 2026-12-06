@@ -21,6 +21,10 @@ Then open http://localhost:8000.
 
 All photos in `assets/photos/` come from the club's current website. Photos that had text printed on them have been cropped, and every photo is resized for the web. Hole diagrams are in `assets/photos/holes/1.jpg` to `18.jpg`. To swap a photo, replace the file and keep its name.
 
+The front-page photo comes in two sizes: `hero-2800.jpg` for large and high-resolution screens, and `hero-1600.jpg` for everything else. The browser picks the right one. If you change it, replace both, and use the largest original you have.
+
+The club crest in `assets/brand/` is the club's own badge, recoloured in champagne gold. The favicon and home-screen icon are the same crest on racing green.
+
 ## Keeping it up to date
 
 All details were checked against the club's website in December 2026. These parts go out of date and need updating each season:
@@ -35,5 +39,6 @@ Hole 10 is listed as 546 yards from the Blue tees, which matches the club's scor
 
 - `assets/main.js`: navigation, course guide, gallery, enquiry form, scroll animations
 - `assets/photos/`: course, clubhouse and history photos, plus hole diagrams
+- `assets/brand/`: the crest, the favicon and the home-screen icon
 - `assets/vendor/`: GSAP, ScrollTrigger and Lenis (smooth scrolling)
 - `assets/fonts/`: Cormorant Garamond and Manrope, self-hosted

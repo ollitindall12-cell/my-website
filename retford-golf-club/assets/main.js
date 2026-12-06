@@ -227,12 +227,14 @@
     .from(".hero__lede", { y: 24, opacity: 0, duration: 1.1 }, .9)
     .from(".hero__ctas > *", { y: 20, opacity: 0, duration: 1, stagger: .1 }, 1.05)
     .from(".hero__card", { x: 30, opacity: 0, duration: 1.2 }, 1.3)
+    .from(".hero__rail > *", { y: 14, opacity: 0, duration: 1, stagger: .06 }, 1.4)
     .from(".nav__inner > *", { y: -16, opacity: 0, duration: .9, stagger: .05 }, .6);
 
   // Hero parallax
   const heroScroll = { trigger: ".hero", start: "top top", end: "bottom top", scrub: true };
   gsap.to(".hero__img", { yPercent: 12, ease: "none", scrollTrigger: heroScroll });
   gsap.to(".hero__content", { y: 120, opacity: 0, ease: "none", scrollTrigger: heroScroll });
+  gsap.to(".hero__rail", { opacity: 0, ease: "none", scrollTrigger: { trigger: ".hero", start: "top top", end: "30% top", scrub: true } });
 
   // Reveal on scroll
   ScrollTrigger.batch(".reveal", {
