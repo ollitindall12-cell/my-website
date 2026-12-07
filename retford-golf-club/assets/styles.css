@@ -277,7 +277,7 @@ p strong { color: var(--ivory); font-weight: 600; }
   filter: drop-shadow(0 2px 3px rgba(0,0,0,.35)) drop-shadow(0 10px 40px rgba(0,0,0,.45));
   text-wrap: balance;
 }
-.hero__title .line { display: block; overflow: hidden; padding-bottom: .07em; }
+.hero__title .line { display: block; overflow: hidden; padding-bottom: .2em; margin-bottom: -.13em; }
 .hero__title .line > span { display: inline-block; }
 .hero__lede { max-width: 540px; text-wrap: pretty; font-size: 18.5px; font-weight: 500; line-height: 1.65; color: #fbf8f1; margin-bottom: 44px; text-shadow: 0 1px 3px rgba(0,0,0,.6), 0 0 24px rgba(0,0,0,.35); }
 .hero__eyebrow { color: var(--gold-light); font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
