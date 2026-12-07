@@ -239,14 +239,19 @@ p strong { color: var(--ivory); font-weight: 600; }
   padding: 140px 0 160px;
 }
 .hero__media { position: absolute; inset: 0; overflow: hidden; background: var(--green-deep); }
-/* A very slow drift on the photo: barely noticeable, but the page feels alive */
-.hero__drift {
-  position: absolute; inset: 0; transform-origin: 62% 46%;
-  animation: hero-drift 32s ease-in-out infinite alternate; will-change: transform;
+/* Slideshow: each photo drifts in slowly, then fades into the next */
+.hero__slides { position: absolute; inset: 0; z-index: 0; isolation: isolate; }
+.hero__slide {
+  position: absolute; inset: 0; opacity: 0; transform-origin: 62% 46%;
+  transition: opacity 2.2s ease-in-out; will-change: opacity, transform;
 }
+.hero__slide.is-active { opacity: 1; z-index: 1; }
+.hero__slide.is-active, .hero__slide.is-leaving { animation: hero-drift 11s linear forwards; }
+.hero__slide:nth-child(2) { transform-origin: 40% 55%; }
+.hero__slide:nth-child(3) { transform-origin: 70% 40%; }
 @keyframes hero-drift {
-  from { transform: scale(1) translate3d(0, 0, 0); }
-  to   { transform: scale(1.07) translate3d(-1.2%, -.6%, 0); }
+  from { transform: scale(1); }
+  to   { transform: scale(1.08); }
 }
 .hero__img {
   position: absolute; inset: -4% 0 0; width: 100%; height: 108%; object-fit: cover; object-position: 60% 45%;
@@ -312,7 +317,7 @@ p strong { color: var(--ivory); font-weight: 600; }
 .hero__seal { width: 44px; height: 44px; margin-right: 4px; opacity: .95; filter: drop-shadow(0 1px 3px rgba(0,0,0,.45)); }
 @media (max-width: 1180px) { .hero__rail { display: none; } }
 
-@media (prefers-reduced-motion: reduce) { .hero__drift { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .hero__slide { animation: none !important; transition: none; } }
 @media (max-width: 900px) {
   .hero { align-items: flex-end; padding-bottom: 200px; }
   .hero__card { left: var(--gutter); right: auto; bottom: 40px; }

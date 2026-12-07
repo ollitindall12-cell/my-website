@@ -21,7 +21,7 @@ Then open http://localhost:8000.
 
 All photos in `assets/photos/` come from the club's current website. Photos that had text printed on them have been cropped, and every photo is resized for the web. Hole diagrams are in `assets/photos/holes/1.jpg` to `18.jpg`. To swap a photo, replace the file and keep its name.
 
-The front-page photo comes in two sizes: `hero-2800.jpg` for large and high-resolution screens, and `hero-1600.jpg` for everything else. The browser picks the right one. If you change it, replace both, and use the largest original you have.
+The front page shows a slow slideshow of three photos, `hero-1`, `hero-2` and `hero-3`, each fading into the next every 7 seconds. Each photo comes in two sizes: `-2800.jpg` for large and high-resolution screens, and `-1600.jpg` for everything else. The browser picks the right one. To swap a photo, replace both sizes and use the largest original you have. To add or remove a photo, copy or delete a `hero__slide` block in `index.html`. If the club ever has drone footage, it can replace the slideshow.
 
 The club crest in `assets/brand/` is the club's own badge, recoloured in champagne gold. The favicon and home-screen icon are the same crest on racing green.
 

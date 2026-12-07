@@ -32,6 +32,22 @@
   });
   $("#year").textContent = new Date().getFullYear();
 
+  /* ---------- Hero slideshow ---------- */
+  const slides = $$(".hero__slide");
+  if (slides.length > 1 && !reduced) {
+    let current = 0;
+    const ready = el => { const im = $("img", el); return im.complete && im.naturalWidth > 0; };
+    setInterval(() => {
+      if (document.hidden) return;
+      const next = (current + 1) % slides.length;
+      if (!ready(slides[next])) return; // wait until the next photo has loaded
+      slides.forEach(el => el.classList.toggle("is-leaving", false));
+      slides[current].classList.replace("is-active", "is-leaving");
+      slides[next].classList.add("is-active");
+      current = next;
+    }, 7000);
+  }
+
   /* ---------- Course guide ---------- */
   const guide = $("#guide");
   if (guide && HOLES.length) {
